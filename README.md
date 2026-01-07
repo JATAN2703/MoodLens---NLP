@@ -1,4 +1,4 @@
-# Sentiment Analysis with Linear Classifiers
+# MoodLens - Sentiment Analysis with Linear Classifiers
 
 ## Project Overview
 This project implements linear classifiers (Perceptron and Logistic Regression) to perform binary sentiment classification on movie reviews. Using the Rotten Tomatoes dataset, the system classifies reviews as either **positive** or **negative**.
